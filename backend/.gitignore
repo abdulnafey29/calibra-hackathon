@@ -1,0 +1,9 @@
+.venv/
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+.test-*/
+*.log
+calibra.db-*
+backups/pre-migration-*.sqlite3

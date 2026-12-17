@@ -1,0 +1,51 @@
+sprint,task_id,title,owner,task_type,estimate_days,actual_days,slip_reason,status,synthetic
+Sprint 1,S1-T01,Frontend delivery item 1-1,Aarav,Frontend,1.9,3.8,UI iteration and responsive rework,completed,True
+Sprint 1,S1-T02,Backend delivery item 1-2,Nisha,Backend,2.8,2.8,No significant delay,completed,True
+Sprint 1,S1-T03,Integration delivery item 1-3,Karthik,Integration,1.9,3.8,Third-party API dependency,completed,True
+Sprint 1,S1-T04,QA delivery item 1-4,Meera,QA,1.9,2.7,Regression scope expanded,completed,True
+Sprint 1,S1-T05,DevOps delivery item 1-5,Dev,DevOps,1.9,2.8,Environment configuration,completed,True
+Sprint 1,S1-T06,Frontend delivery item 1-6,Aarav,Frontend,2.4,4.8,Design feedback arrived late,completed,True
+Sprint 1,S1-T07,Backend delivery item 1-7,Nisha,Backend,3.8,4.0,Minor schema adjustment,completed,True
+Sprint 1,S1-T08,Integration delivery item 1-8,Karthik,Integration,2.8,5.2,Vendor sandbox instability,completed,True
+Sprint 1,S1-T09,QA delivery item 1-9,Meera,QA,2.8,3.8,Additional browser coverage,completed,True
+Sprint 1,S1-T10,DevOps delivery item 1-10,Dev,DevOps,2.8,4.0,Pipeline permissions,completed,True
+Sprint 2,S2-T01,Frontend delivery item 2-1,Aarav,Frontend,1.9,3.9,UI iteration and responsive rework,completed,True
+Sprint 2,S2-T02,Backend delivery item 2-2,Nisha,Backend,2.9,2.9,No significant delay,completed,True
+Sprint 2,S2-T03,Integration delivery item 2-3,Karthik,Integration,1.9,3.9,Third-party API dependency,completed,True
+Sprint 2,S2-T04,QA delivery item 2-4,Meera,QA,1.9,2.7,Regression scope expanded,completed,True
+Sprint 2,S2-T05,DevOps delivery item 2-5,Dev,DevOps,1.9,2.9,Environment configuration,completed,True
+Sprint 2,S2-T06,Frontend delivery item 2-6,Aarav,Frontend,2.4,4.9,Design feedback arrived late,completed,True
+Sprint 2,S2-T07,Backend delivery item 2-7,Nisha,Backend,3.9,4.1,Minor schema adjustment,completed,True
+Sprint 2,S2-T08,Integration delivery item 2-8,Karthik,Integration,2.9,5.4,Vendor sandbox instability,completed,True
+Sprint 2,S2-T09,QA delivery item 2-9,Meera,QA,2.9,3.9,Additional browser coverage,completed,True
+Sprint 2,S2-T10,DevOps delivery item 2-10,Dev,DevOps,2.9,4.1,Pipeline permissions,completed,True
+Sprint 3,S3-T01,Frontend delivery item 3-1,Aarav,Frontend,2.0,4.0,UI iteration and responsive rework,completed,True
+Sprint 3,S3-T02,Backend delivery item 3-2,Nisha,Backend,3.0,3.0,No significant delay,completed,True
+Sprint 3,S3-T03,Integration delivery item 3-3,Karthik,Integration,2.0,4.0,Third-party API dependency,completed,True
+Sprint 3,S3-T04,QA delivery item 3-4,Meera,QA,2.0,2.8,Regression scope expanded,completed,True
+Sprint 3,S3-T05,DevOps delivery item 3-5,Dev,DevOps,2.0,3.0,Environment configuration,completed,True
+Sprint 3,S3-T06,Frontend delivery item 3-6,Aarav,Frontend,2.5,5.0,Design feedback arrived late,completed,True
+Sprint 3,S3-T07,Backend delivery item 3-7,Nisha,Backend,4.0,4.2,Minor schema adjustment,completed,True
+Sprint 3,S3-T08,Integration delivery item 3-8,Karthik,Integration,3.0,5.5,Vendor sandbox instability,completed,True
+Sprint 3,S3-T09,QA delivery item 3-9,Meera,QA,3.0,4.0,Additional browser coverage,completed,True
+Sprint 3,S3-T10,DevOps delivery item 3-10,Dev,DevOps,3.0,4.2,Pipeline permissions,completed,True
+Sprint 4,S4-T01,Frontend delivery item 4-1,Aarav,Frontend,2.0,4.1,UI iteration and responsive rework,completed,True
+Sprint 4,S4-T02,Backend delivery item 4-2,Nisha,Backend,3.1,3.1,No significant delay,completed,True
+Sprint 4,S4-T03,Integration delivery item 4-3,Karthik,Integration,2.0,4.1,Third-party API dependency,completed,True
+Sprint 4,S4-T04,QA delivery item 4-4,Meera,QA,2.0,2.9,Regression scope expanded,completed,True
+Sprint 4,S4-T05,DevOps delivery item 4-5,Dev,DevOps,2.0,3.1,Environment configuration,completed,True
+Sprint 4,S4-T06,Frontend delivery item 4-6,Aarav,Frontend,2.6,5.1,Design feedback arrived late,completed,True
+Sprint 4,S4-T07,Backend delivery item 4-7,Nisha,Backend,4.1,4.3,Minor schema adjustment,completed,True
+Sprint 4,S4-T08,Integration delivery item 4-8,Karthik,Integration,3.1,5.6,Vendor sandbox instability,completed,True
+Sprint 4,S4-T09,QA delivery item 4-9,Meera,QA,3.1,4.1,Additional browser coverage,completed,True
+Sprint 4,S4-T10,DevOps delivery item 4-10,Dev,DevOps,3.1,4.3,Pipeline permissions,completed,True
+Sprint 5,S5-T01,Frontend delivery item 5-1,Aarav,Frontend,2.1,4.2,UI iteration and responsive rework,completed,True
+Sprint 5,S5-T02,Backend delivery item 5-2,Nisha,Backend,3.2,3.2,No significant delay,completed,True
+Sprint 5,S5-T03,Integration delivery item 5-3,Karthik,Integration,2.1,4.2,Third-party API dependency,completed,True
+Sprint 5,S5-T04,QA delivery item 5-4,Meera,QA,2.1,2.9,Regression scope expanded,completed,True
+Sprint 5,S5-T05,DevOps delivery item 5-5,Dev,DevOps,2.1,3.2,Environment configuration,completed,True
+Sprint 5,S5-T06,Frontend delivery item 5-6,Aarav,Frontend,2.6,5.2,Design feedback arrived late,completed,True
+Sprint 5,S5-T07,Backend delivery item 5-7,Nisha,Backend,4.2,4.4,Minor schema adjustment,completed,True
+Sprint 5,S5-T08,Integration delivery item 5-8,Karthik,Integration,3.2,5.8,Vendor sandbox instability,completed,True
+Sprint 5,S5-T09,QA delivery item 5-9,Meera,QA,3.2,4.2,Additional browser coverage,completed,True
+Sprint 5,S5-T10,DevOps delivery item 5-10,Dev,DevOps,3.2,4.4,Pipeline permissions,completed,True
